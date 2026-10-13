@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration</title>
+</head>
+
+<body>
+    <h1>Registration</h1>
+    <table style="width: 100%;">
+        <tbody>
+            <tr >
+                <td style="width: 33%; vertical-align: top; padding: 10px;">
+               <form  method="post">
+    <fieldset style="height: 300px;"> 
+       <legend >General Information</legend>
+       <table>
+     <tr>
+        <td>
+            <label for="fname">First Name :</label>
+        </td>
+        <td>
+            <input type="text" name="firstname" id="fname">
+        </td>	
+     </tr>
+	
+       <tr>
+        <td>
+            <label for="lname">Last Name :</label>
+        </td>
+        <td>
+            <input type="text" name="lastname" id="lname">	
+        </td>	
+     </tr>
+	
+       <tr>
+            <td>
+                <label>Gender   :</label>
+            </td>
+            <td>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" name="gender" id="female" value="female">
+                <label for="female">Female</label>
+            </td>
+        </tr>
+
+    <tr>
+        <td>
+            <label for="faname">Father's Name :</label>
+        </td>
+	    <td>
+        <input type="text" name="fathername" id="faname">
+        <input type="file">
+        </td>
+    	
+    </tr>
+	 <tr>
+        <td>
+            <label for="moname">Mother's Name :</label>
+        </td>
+	    <td>
+        <input type="text" name="mothername" id="moname">
+        </td>
+    </tr>
+	
+
+    
+    <tr>
+        <td>
+            <label for="bloodGroup">Blood Group :</label>
+        </td>
+        <td>
+            <select name="bloodgroup" id="bloodgroup">
+                <option value="Apositive">A +</option>
+                <option value="Bpositive">B +</option>
+                <option value="Opositive">O +</option>
+                <option value="ABpositive">AB +</option>
+                <option value="ABNegative">AB -</option>
+                <option value="ONegative">O -</option>
+                <option value="ANegative">A -</option>
+                <option value="BNegative">B -</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <label for="religion">Religion :</label>
+        </td>
+        <td>
+            <select name="religion" id="religion">
+                <option value="Islam">Islam</option>
+                <option value="Hindu">Hindu</option>
+                <option value="Christian">Christian</option>
+                <option value="Budha">Budha</option>
+            </select>
+        </td>
+    </tr>
+    
+       </table>
+    
+</fieldset>
+</form>
+</td>
+
+<td style="width: 33%; vertical-align: top; padding: 10px;">
+<form method="Post">
+<fieldset style="height: 300px;">
+    <legend>Contact Information</legend>
+    <table>
+        <tbody>
+        <tr>
+            <td>
+                <label for="em">Email :</label>
+            </td>
+            <td>
+                <input type="email" name="email" id="em">
+            </td>
+        </tr>
+         <tr>
+            <td>
+                <label for="phone">Phone/Mobile :</label>
+            </td>
+            <td>
+                <input type="text" name="phonenum" id="phone">	
+            </td>
+        </tr>
+         <tr>
+            <td>
+                <label for="web">Website :</label>
+            </td>
+            <td>
+                <input type="url" name="website" id="web">
+            </td>
+        </tr>
+    
+ 
+<tr>
+    <td>
+        <label for="address">Address:</label>
+    </td>
+    <td>
+        <fieldset>
+            <legend>Present Address:</legend>
+
+            <select name="country" id="country">
+                <option value="Bangladesh">Bangladesh</option>
+                <option value="america">America</option>
+                <option value="india">India</option>
+            </select>
+
+            <select name="capital" id="capital">
+                <option value="dhaka">Dhaka</option>
+                <option value="america">America</option>
+                <option value="india">India</option>
+            </select>
+ 
+            <br>
+
+            <textarea
+                name="address"
+                id="address"
+                cols="25"
+                rows="6"
+                placeholder="Road/Street/City"
+            ></textarea>
+   
+            <br>
+
+            <input
+                type="text"
+                name="postcode"
+                id="postcode"
+                placeholder="Post Code"
+                size="20"
+            >
+        </fieldset>
+    </td>
+</tr>
+
+      </tbody>
+    </table>
+    </fieldset>        
+</form>
+</td>
+
+<td style="width: 33%; vertical-align: top; padding: 10px;">
+<form method="post">
+    <fieldset style="height: 300px;">
+        <legend>Account Information</legend>
+        <table>
+            <tr>
+                <td>
+                    <label for="username">Username :</label>
+                </td>
+                <td>
+                    <input type="text" id="username" name="username">
+                </td>
+            </tr>
+     <tr>
+        <td>
+              <label for="pwd">Password :</label>
+        </td>
+        <td>
+             <input type="password" id="pwd" name="password">
+        </td>
+    </tr>
+  
+     
+    <tr>
+        <td>
+            <label for="cpwd">Confirm Password :</label>
+        </td>
+        <td>
+            <input type="password" id="cpwd" name="confirm_password">
+        </td>
+    </tr>   
+    </table>   
+    </fieldset>
+    <input type="submit" value="Register">
+</form>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

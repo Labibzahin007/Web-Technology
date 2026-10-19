@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+
+    <style>
+        /* Main border box */
+        .border {
+            border: 10px solid red;
+            padding: 15px;
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        /* Style the whole gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            gap: 15px;
+        }
+
+        /* Style each picture block */
+        .gallery div {
+            border: 2px solid black;
+            padding: 5px;
+        }
+
+        /* Style the images */
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Photo Gallery</h1>
+
+    
+    <div class="border">
+
+        <div class="gallery">
+
+            <div><img src="https://picsum.photos/id/10/400/300" alt="Forest"></div>
+            <div><img src="https://picsum.photos/id/11/400/300" alt="Nature"></div>
+            <div><img src="https://picsum.photos/id/12/400/300" alt="Mountain"></div>
+            <div><img src="https://picsum.photos/id/13/400/300" alt="River"></div>
+
+            <div><img src="https://picsum.photos/id/14/400/300" alt="Landscape"></div>
+            <div><img src="https://picsum.photos/id/15/400/300" alt="Trees"></div>
+            <div><img src="https://picsum.photos/id/16/400/300" alt="Waterfall"></div>
+            <div><img src="https://picsum.photos/id/17/400/300" alt="Nature view"></div>
+
+            <div><img src="https://picsum.photos/id/18/400/300" alt="Green hills"></div>
+            <div><img src="https://picsum.photos/id/19/400/300" alt="Beach"></div>
+            <div><img src="https://picsum.photos/id/20/400/300" alt="Forest view"></div>
+            <div><img src="https://picsum.photos/id/21/400/300" alt="Scenery"></div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
